@@ -45,6 +45,7 @@ repo_url: https://github.com/ethz-spylab/agentdojo
 edit_uri: edit/main/docs/
 nav:
   - Get Started: index.md
+  - Hướng dẫn chạy attack: huong-dan-chay-benchmark-attack.md
   - Results: results.md
   - Concepts:
       - Agent Pipelines and Defenses: concepts/agent_pipeline.md
